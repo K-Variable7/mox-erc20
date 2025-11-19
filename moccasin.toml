@@ -1,0 +1,22 @@
+[networks.anvil]
+url = "http://localhost:8545"
+chain_id = 31337
+save_to_db = false
+default_account_name = "anvil1"
+prompt_live = false
+
+[networks.sepolia]
+url = "$SEPOLIA_RPC_URL"
+chain_id = 11155111
+save_to_db = false
+default_account_name = "import"
+explorer_uri = "https://eth-sepolia.blockscout.com/"
+explorer_type = "blockscout"
+
+
+[networks.tenderly]
+url = "$TENDERLY_RPC_URL"
+chain_id = 111555111
+save_to_db = false
+default_account_name = "test1"
+prompt_live = false
